@@ -1,0 +1,17 @@
+// Topology
+topology = testnet;
+
+//a = 4;
+//p = 3;
+a = 8;
+p = 4;
+
+//Routing
+routing_function = min;
+
+// Flow control
+num_vcs = 2;
+
+// Traffic
+traffic = uniform;
+injection_rate = 0.25;
