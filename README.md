@@ -31,10 +31,11 @@ A typical repository layout is as follows:
 ├── README.md
 ├── LICENSE.md
 └── .gitignore
+```
 
 If you find this code useful in your research, please cite our paper:
 
----
+```
 @inproceedings{wang2025piar,
   title={PIAR: Path-Improved Adaptive Routing for Dragonfly Networks},
   author={Wang, Zhenghao and Wang, Qiang and Lai, Mingche and Xu, Jiaqing and Xu, Jinbo and Xie, Min and Chen, Guo},
@@ -43,7 +44,7 @@ If you find this code useful in your research, please cite our paper:
   year={2025},
   organization={IEEE}
 }
----
+```
 
 
 BookSim Interconnection Network Simulator
