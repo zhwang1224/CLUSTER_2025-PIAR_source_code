@@ -137,14 +137,14 @@ IQRouter::IQRouter( Configuration const & config, Module *parent,
 
   // Min_Routing
   // using for contention detection
-  if(gWIN_vc){
-    string const rf_min = config.GetStr("routing_function_min") + "_" + config.GetStr("topology");
-    map<string, tRoutingFunction>::const_iterator rf_min_iter = gRoutingFunctionMap.find(rf_min);
-    if(rf_min_iter == gRoutingFunctionMap.end()) {
-      Error("Invalid routing function: " + rf_min);
-    }
-    _rf_min = rf_min_iter->second;
-  }
+  // if(gWIN_vc){
+  //   string const rf_min = config.GetStr("routing_function_min") + "_" + config.GetStr("topology");
+  //   map<string, tRoutingFunction>::const_iterator rf_min_iter = gRoutingFunctionMap.find(rf_min);
+  //   if(rf_min_iter == gRoutingFunctionMap.end()) {
+  //     Error("Invalid routing function: " + rf_min);
+  //   }
+  //   _rf_min = rf_min_iter->second;
+  // }
 
   // using piggyback 
   if(gPB){
